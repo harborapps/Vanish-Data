@@ -79,7 +79,7 @@ jobs:
         run: |
           tag="vanish-v$VERSION_NAME"
           # Vanish.apk is the same file under a fixed name, so
-          # https://github.com/jbecher728/Vanish-Data/releases/latest/download/Vanish.apk always gets the newest.
+          # https://github.com/harborapps/Vanish-Data/releases/latest/download/Vanish.apk always gets the newest.
           cp "Vanish-$VERSION_NAME.apk" Vanish.apk
           gh release create "$tag" "Vanish-$VERSION_NAME.apk" Vanish.apk \
             --latest \

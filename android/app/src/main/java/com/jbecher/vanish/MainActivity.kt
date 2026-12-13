@@ -735,8 +735,8 @@ private fun appVersion(): String {
 
 // ---------------------------------------------------------------- About & help
 
-private const val HARBOR_URL = "https://jbecher728.github.io/Harbor/"
-private const val SOURCE_URL = "https://github.com/jbecher728/Vanish-Data"
+private const val HARBOR_URL = "https://harborapps.github.io/Harbor/"
+private const val SOURCE_URL = "https://github.com/harborapps/Vanish-Data"
 
 private val HOW_IT_WORKS = listOf(
     "Finds the brokers" to "Vanish keeps a list of data brokers from public registries (California's broker registry and others), plus big companies like Google, Meta and Amazon.",
