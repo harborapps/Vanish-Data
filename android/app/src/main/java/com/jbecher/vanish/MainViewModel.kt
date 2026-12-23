@@ -166,7 +166,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
     fun checkPassword(password: String) = work("Checking password") {
         val n = Breach.passwordCount(password)
         passwordResult = if (n == 0) "Not found in any known breach. Still, never reuse it."
-        else "Found $n times in breaches. Stop using this password everywhere."
+        else "Found ${if (n == 1) "once" else "$n times"} in breaches. Stop using this password everywhere."
     }
 
     fun clearPasswordResult() { passwordResult = null }
